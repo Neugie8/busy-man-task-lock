@@ -13,24 +13,11 @@ A RuneLite plugin for OS Neugie's task-locked Ironman series. It runs **alongsid
 
 All lists (minigames, Quest Gate triggers) can be edited in the plugin's settings.
 
-## How to use it on stream
+## How to use it
 
 1. Roll a task in Collection Log Master.
 2. Paste the task text into the Task Lock Rules side panel and press **Set**.
 3. When you finish it, press **Task complete** here and complete it in Collection Log Master too.
 4. To reroll: press the matching reroll button here, then do the Collection Log Master reroll steps (complete, roll the new task, mark the old one incomplete).
 
-## Building and testing it
-
-You need JDK 11 or newer and IntelliJ IDEA (Community is free).
-
-1. Make a copy of RuneLite's official plugin template: https://gh.ali360.cloudns.ch/runelite/example-plugin
-2. Replace its `src` folder, `build.gradle`, `settings.gradle` and `runelite-plugin.properties` with the ones in this folder.
-3. Open the folder in IntelliJ and let Gradle finish loading.
-4. Run `TaskLockRulesPluginTest` (under `src/test`). It opens a RuneLite window in developer mode with the plugin loaded.
-
-This only runs on your computer. To make it available to everyone (and inside the normal RuneLite launcher), submit it to the RuneLite Plugin Hub, where it gets reviewed first.
-
-## Jagex rules
-
-The plugin never clicks, types or moves anything in the game. It only reads chat messages and shows panels and overlays, which is what the Plugin Hub allows.
+The plugin never clicks, types or moves anything in the game. It only reads chat messages and shows a side panel and an overlay.
